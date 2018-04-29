@@ -4,7 +4,7 @@
 * [AfterTanks]()
 
 ### Developer blog-posts
-A _process journal_ relevant to the three projets is published online.
+A _process journal_ relevant to the three projets above is published online on this github page.
 * https://github.com/mlopezracine/cart415/blob/master/README.md 
 
 ## FACTSHEET
