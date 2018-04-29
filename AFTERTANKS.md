@@ -9,7 +9,7 @@ April 29, 2018
 Windows, Mac OS X
 
 **Website:** <br>
-_
+* https://mlopezracine.itch.io/aftertanks
 
 **Regular Price:** <br>
 It's free!
@@ -51,7 +51,7 @@ While creating **AfterTanks**, I wanted to explore the different states of mater
 **Unity Technologies** <br>
 [Tanks! Tutorial](https://unity3d.com/fr/learn/tutorials/s/tanks-tutorial)
 
-** Pippin Barr** <br>
+**Pippin Barr** <br>
 AI
 
 **Méline Lopez-Racine** <br>
