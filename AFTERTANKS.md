@@ -12,7 +12,7 @@ _
 _
 
 **Regular Price:** <br>
-Free.	
+It's free!
 
 ## Description
 It's about tanks and the afterlife.
@@ -22,9 +22,9 @@ _
 
 ## Features
 * Tanks
-* They were resting
-* Then, they screamed
-* Therefore, they were not anymore.
+* Dead
+* Afterlife
+* Void
 
 ## Images
 _
@@ -41,11 +41,11 @@ _
 She created AfterTanks
 
 ## Screaming Tanks Credits
-**Méline Lopez-Racine** <br>
-Everything
+**Unity Technologies** <br>
+[Tanks! Tutorial](https://unity3d.com/fr/learn/tutorials/s/tanks-tutorial)
 
-**Unity** <br>
-One asset, the tank
+**Méline Lopez-Racine** <br>
+Everything else
 
 ## Contact
 Email: mlopezracine@gmail.com
