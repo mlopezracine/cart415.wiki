@@ -36,7 +36,7 @@ _
 
 ## ADDITIONAL LINKS
 [Process Journal](https://github.com/mlopezracine/cart415/blob/master/README.md) <br>
-[Assignment](https://github.com/pippinbarr/cart415-2018/wiki/3D-Objects-Project)
+[Assignment Requirements](https://github.com/pippinbarr/cart415-2018/wiki/3D-Objects-Project)
 
 ## ABOUT Mélina Lopez-Racine
 [I make games.](https://github.com/mlopezracine/cart415/wiki/Home) <br>
