@@ -6,7 +6,7 @@ Mélina Lopez-Racine
 April 29, 2018
 
 **Platforms:** <br>
-Mac OS X, Windows
+Windows, Mac OS X
 
 **Website:** <br>
 _
@@ -35,10 +35,11 @@ _
 _
 
 ## ADDITIONAL LINKS
-_
+[Process Journal](https://github.com/mlopezracine/cart415/blob/master/README.md) <br>
+[Assignment Requirements](https://github.com/pippinbarr/cart415-2018/wiki/Lights%2C-Camera-Project)
 
 ## ABOUT Mélina Lopez-Racine
-[Mélina is a student that makes games](https://github.com/mlopezracine/cart415/wiki/Home) <br>
+[I make games](https://github.com/mlopezracine/cart415/wiki/Home) <br>
 
 I created Tanks vs Shadow Hands within the framework of the course CART415: Game Studio I, given by the Computation Arts department of Concordia University, winter semester 2018.
 
