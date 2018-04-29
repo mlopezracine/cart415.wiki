@@ -20,7 +20,7 @@ What's the goal of _Tanks!_? Does it end at one point, or is it an endless battl
 Blue Tank has to try their best to destroy Red Tank. In case of failure, Blue Tank will be send in limbo. As the Blue Tank walks around the environment, they encounter a building and may go explore inside. The building offers two exits, two choices Blue Tank has to make.
 
 ## HISTORY
-**AfterTanks** started as an exercise to redefine (or change) the game Tanks! with any 3D element. At first, I wanted to reuse the buildings asset, and to create a new brutalist architecture with them. It was not working the way I intended to, as 
+**AfterTanks** started as an exercise to redefine (or change) the game Tanks! with any 3D element. At first, I wanted to reuse the buildings asset, and to create a new brutalist architecture with them. It was not working the way I intended to, yet I kept the architecture. I combined the base tutorial with the new environment, which became the afterlife. However, it still was not enough and did not meet the criteria of the assignment. I changed the concept and introduced the void. Then, the experience was complete.  
 
 ## FEATURES
 * Tanks
@@ -52,7 +52,7 @@ While creating **AfterTanks**, I wanted to explore the different states of mater
 [Tanks! Tutorial](https://unity3d.com/fr/learn/tutorials/s/tanks-tutorial)
 
 ** Pippin Barr** <br>
-Red tank AI
+AI
 
 **Méline Lopez-Racine** <br>
 Everything else
