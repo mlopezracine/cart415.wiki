@@ -1,7 +1,7 @@
 ## PROJECTS
-* [Tanks vs Shadow Hands](https://github.com/mlopezracine/cart415/wiki/Press-Kit-1)
-* [Screaming Tanks]()
-* [AfterTanks]()
+* [Tanks vs Shadow Hands](https://github.com/mlopezracine/cart415/wiki/TANKSVSSHADOWHANDS)
+* [Screaming Tanks](https://github.com/mlopezracine/cart415/wiki/SCREAMINGTANKS)
+* [AfterTanks](https://github.com/mlopezracine/cart415/wiki/AFTERTANKS)
 
 ### Developer Process Journal
 A _process journal_ relevant to the three projets above is published online on this github page.
