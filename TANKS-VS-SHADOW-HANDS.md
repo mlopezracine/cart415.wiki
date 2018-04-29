@@ -38,9 +38,11 @@ _
 _
 
 ## About Mélina Lopez-Racine
-[Mélina is a student that makes games (?)](https://github.com/mlopezracine/cart415/wiki/ABOUT) <br>
+[Mélina is a student that makes games](https://github.com/mlopezracine/cart415/wiki/Home) <br>
 
-She created Tanks vs Shadow Hanks 
+I created Tanks vs Shadow Hands within the framework of the course CART415: Game Studio I, given by the Computation Arts department of Concordia University, winter semester 2018.
+
+Tanks! was about war, victory and defeat, so I created a game about war and defeat. Instead of having players fighting against each other, I changed the purpose and made them fight a common enemy. They may also shoot each other to regard part of their lost light, to keep their ally a bit longer. Furthermore, I approach this project with the goal of completely change the aesthetic, and to make the new mechanics work around it. 
 
 ## Tanks vs Shadow Hands Credits
 **Unity Technologies** <br>
