@@ -10,7 +10,6 @@ A _process journal_ relevant to the three projets above is published online on t
 ## FACTSHEET
 ### Developer
 Mélina Lopez-Racine <br>
-_Based in Montréal, Canada_
 
 ### Websites
 * https://github.com/mlopezracine
@@ -22,7 +21,7 @@ _Based in Montréal, Canada_
 * https://globalgamejam.org/users/captainoctopus
 
 ### About Mélina Lopez-Racine
-Mélina holds a diploma of College Studies in 3D Animation, and is currently a full-time student in Computation Arts at Concordia University. She also participates in various game jams, and works on projects that may be called video games and/ or interactive experiences. She cares more about aesthetic and the overall experience than gameplay.
+Mélina considers herself to be an artist, lives in Montréal (Canada), holds a diploma of College Studies in 3D Animation, and is currently a full-time student in Computation Arts at Concordia University. She also participates in various game jams, and works on projects that may be called video games and/ or interactive experiences. She cares more about aesthetic and the overall experience than gameplay.
 
 ## CONTACT
 * email: mlopezracine@gmail.com
