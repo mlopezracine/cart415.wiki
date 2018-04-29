@@ -10,7 +10,7 @@ A _process journal_ relevant to the three projets above is published online on t
 ## FACTSHEET
 ### Developer
 Mélina Lopez-Racine <br>
-Based in Montréal, Canada
+_Based in Montréal, Canada_
 
 ### Websites
 * https://github.com/mlopezracine
