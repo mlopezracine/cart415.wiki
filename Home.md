@@ -11,10 +11,11 @@ A _process journal_ relevant to the three projets above is published online on t
 ### Developer
 Mélina Lopez-Racine
 
-### Website
+### Websites
 * https://github.com/mlopezracine
+* https://mlopezracine.itch.io
 
-### Others
+### Other Webs
 * https://www.instagram.com/mlracine/
 * https://devmlopezracine.tumblr.com/
 * https://globalgamejam.org/users/captainoctopus
