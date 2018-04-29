@@ -10,7 +10,7 @@ A _process journal_ relevant to the three projets above is published online on t
 ## FACTSHEET
 ### Developer
 Mélina Lopez-Racine <br>
-Based in Montréal, Canada (_a.k.a_ "I speak franglais.")
+Based in Montréal, Canada
 
 ### Websites
 * https://github.com/mlopezracine
