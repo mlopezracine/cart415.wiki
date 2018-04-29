@@ -9,7 +9,7 @@ April 29, 2018
 Windows, Mac OS X
 
 **Website:** <br>
-https://mlopezracine.itch.io/screamingtanks
+https://mlopezracine.itch.io/screaming-tanks
 
 **Regular Price:** <br>
 It's free!	
