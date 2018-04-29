@@ -3,19 +3,19 @@
 Mélina Lopez-Racine
 
 **Release date:** <br>
-_ February, 2018
+April 29, 2018
 
 **Platforms:** <br>
-_
+Mac OS X, Windows
 
 **Website:** <br>
 _
 
 **Regular Price:** <br>
-Free.	
+It's free!
 
 ## Description
-_
+Green tank is no more, Red and Blue tanks must survive as long as they can. The shadow hands want to steal their light, but Red and Blue tanks need to cooperate if they want to stand a chance against them. 
 
 ## History
 _
@@ -23,11 +23,13 @@ _
 ## Features
 * Tanks
 * 2 player local co-op
-* Shadow hands as enemies
-* Light as healt
+* Shadow hands are enemies
+* Light is healt
 
 ## Images
-_
+![](https://i.imgur.com/5h2ZaMw.png)
+![](https://i.imgur.com/u8MqaIB.png)
+![](https://i.imgur.com/jPY6C0Q.png)
 
 ## Video
 _
@@ -41,12 +43,12 @@ _
 She created Tanks vs Shadow Hanks 
 
 ## Tanks vs Shadow Hands Credits
-**Méline Lopez-Racine** <br>
-Everything
-
 **Unity Technologies** <br>
 [Tanks! Tutorial](https://unity3d.com/fr/learn/tutorials/s/tanks-tutorial)
 
+**Méline Lopez-Racine** <br>
+Everything else
+
 ## Contact
-Email: mlopezracine@gmail.com
+Email: mlopezracine@gmail.com <br>
 Web: https://github.com/mlopezracine
