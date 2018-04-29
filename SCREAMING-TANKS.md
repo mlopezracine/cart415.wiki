@@ -37,10 +37,11 @@ It's free!
 _
 
 ## ADDITIONAL LINKS
-_
+[Process Journal](https://github.com/mlopezracine/cart415/blob/master/README.md)
+[Assignment Requirements](https://github.com/pippinbarr/cart415-2018/wiki/Sound-Project)
 
 ## ABOUT Mélina Lopez-Racine
-[I make games.](https://github.com/mlopezracine/cart415/wiki/ABOUT) <br>
+[I make games.](https://github.com/mlopezracine/cart415/wiki/Home) <br>
 
 I created **Screaming Tanks** within the framework of the course CART415: Game Studio I, given by the Computation Arts department of Concordia University, winter semester 2018.
 
