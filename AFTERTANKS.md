@@ -35,10 +35,11 @@ It's about finding a concept within a concept, within a concept.
 _
 
 ## ADDITIONAL LINKS
-_
+[Process Journal](https://github.com/mlopezracine/cart415/blob/master/README.md) <br>
+[Assignment](https://github.com/pippinbarr/cart415-2018/wiki/3D-Objects-Project)
 
 ## ABOUT Mélina Lopez-Racine
-[I make games.](https://github.com/mlopezracine/cart415/wiki/ABOUT) <br>
+[I make games.](https://github.com/mlopezracine/cart415/wiki/Home) <br>
 
 I created **_After_Tanks!** within the framework of the course CART415: Game Studio I, given by the Computation Arts department of Concordia University, winter semester 2018.
 
