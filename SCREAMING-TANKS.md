@@ -47,7 +47,7 @@ Mostly everything
 **Léandre Monette** <br>
 All four screaming sounds
 
-**Various Users on Freesound.org**
+**Various Users on _freesound.org_** <br>
 The other sounds
 
 **Unity** <br>
