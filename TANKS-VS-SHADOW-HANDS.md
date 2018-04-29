@@ -35,7 +35,7 @@ _
 _
 
 ## ADDITIONAL LINKS
-[Process Journal](https://github.com/mlopezracine/cart415/blob/master/README.md) <br>
+[Process Journal](https://github.com/mlopezracine/cart415/blob/master/README.md#light--camera-prototype) <br>
 [Assignment Requirements](https://github.com/pippinbarr/cart415-2018/wiki/Lights%2C-Camera-Project)
 
 ## ABOUT Mélina Lopez-Racine
