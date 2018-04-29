@@ -51,5 +51,5 @@ I created **_After_Tanks!** within the framework of the course CART415: Game Stu
 Everything else
 
 ## CONTACT
-Email: mlopezracine@gmail.com
+Email: mlopezracine@gmail.com <br>
 Web: https://github.com/mlopezracine
