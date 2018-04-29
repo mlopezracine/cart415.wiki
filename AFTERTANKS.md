@@ -9,7 +9,7 @@ April 29, 2018
 Windows, Mac OS X
 
 **Website:** <br>
-* https://mlopezracine.itch.io/aftertanks
+https://mlopezracine.itch.io/aftertanks
 
 **Regular Price:** <br>
 It's free!
