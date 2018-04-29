@@ -3,40 +3,44 @@
 Mélina Lopez-Racine
 
 **Release date:** <br>
-_ March?, 2018
+April 29, 2018
 
 **Platforms:** <br>
-_
+Windows, Mac OS X
 
 **Website:** <br>
 _
 
 **Regular Price:** <br>
-Free.	
+It's free!	
 
 ## DESCRIPTION
-Don't touch the tanks, they don't want to be disturbed. 
+> Don't touch the tanks, they don't want to be disturbed. 
+
+**Screaming Tanks** is an interactive experience, where players have the choice to disturb the tanks or to let them be. If a player decides to click on the tanks, they will be rip apart from their nest, causing them pain. Tanks will unleash a scream before crashing in the ground, causing them to abruptly shatter. If all the tanks are destroyed, there is nothing left to do, but to throw pieces of the demolished tanks and contemplate the result.
 
 ## HISTORY
-_
+**Screaming Tanks** is an attempt to confront players with the choice to engage the piece and discover the interaction, or to let the ecosystem of the game alone and be ok with not playing the game. It might be successful in what it tries to convey, or not all. Nevertheless, during playtests some players decided to stop playing after ripping one or two tanks from the mass, having enough of the screams. Others decided to destroy the ecosystem. There are no good or wrong ways to interact with it, all experiences were shape around what players though to be right and wanted to do.  
 
 ## FEATURES
-* Tanks
-* They were resting
-* Then, they screamed
-* Therefore, they were not anymore.
+* Tanks;
+* They were resting;
+* They started to scream;
+* Then, they were no more.
 
 ## IMAGES
-_
+![](https://i.imgur.com/HyrCh01.jpg)
+![](https://i.imgur.com/jxcE5ZT.jpg)
+![](https://i.imgur.com/wKmpGVw.jpg)
 
 ## VIDEO
 _
 
-## ADDITIONAL 
+## ADDITIONAL LINKS
 _
 
 ## ABOUT Mélina Lopez-Racine
-[Mélina is a student that makes games (?)](https://github.com/mlopezracine/cart415/wiki/ABOUT) <br>
+[I make games.](https://github.com/mlopezracine/cart415/wiki/ABOUT) <br>
 
 I created **Screaming Tanks** within the framework of the course CART415: Game Studio I, given by the Computation Arts department of Concordia University, winter semester 2018.
 
@@ -59,5 +63,5 @@ The other sounds
 One asset, the tank
 
 ## CONTACT
-Email: mlopezracine@gmail.com
+Email: mlopezracine@gmail.com <br>
 Web: https://github.com/mlopezracine
