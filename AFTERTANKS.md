@@ -3,10 +3,10 @@
 Mélina Lopez-Racine
 
 **Release date:** <br>
-_ hmm, 2018
+April 29, 2018
 
 **Platforms:** <br>
-_
+Windows, Mac OS X
 
 **Website:** <br>
 _
@@ -14,39 +14,41 @@ _
 **Regular Price:** <br>
 It's free!
 
-## Description
+## DESCRIPTION
 It's about tanks and the afterlife.
 
-## History
-_
+## HISTORY
+It's about finding a concept within a concept, within a concept.
 
-## Features
+## FEATURES
 * Tanks
 * Dead
 * Afterlife
 * Void
 
-## Images
+## IMAGES
+![](https://i.imgur.com/P0XC62a.jpg)
+![](https://i.imgur.com/oAzGyZ9.jpg)
+![](https://i.imgur.com/HhnQhAe.jpg)
+
+## VIDEO
 _
 
-## Video
+## ADDITIONAL LINKS
 _
 
-## Additional Links
-_
+## ABOUT Mélina Lopez-Racine
+[I make games.](https://github.com/mlopezracine/cart415/wiki/ABOUT) <br>
 
-## About Mélina Lopez-Racine
-[Mélina is a student that makes games (?)](https://github.com/mlopezracine/cart415/wiki/ABOUT) <br>
+I created **_After_Tanks!** within the framework of the course CART415: Game Studio I, given by the Computation Arts department of Concordia University, winter semester 2018.
 
-She created AfterTanks
-
-## Screaming Tanks Credits
+## CREDITS
 **Unity Technologies** <br>
 [Tanks! Tutorial](https://unity3d.com/fr/learn/tutorials/s/tanks-tutorial)
 
 **Méline Lopez-Racine** <br>
 Everything else
 
-## Contact
+## CONTACT
 Email: mlopezracine@gmail.com
 Web: https://github.com/mlopezracine
