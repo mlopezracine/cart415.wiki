@@ -1,3 +1,34 @@
-cart415 wiki
+## PROJECTS
+* [Tanks vs Shadow Hands](https://github.com/mlopezracine/cart415/wiki/Press-Kit-1)
+* [Screaming Tanks]()
+* [AfterTanks]()
 
-* [Press Kit 1](https://github.com/mlopezracine/cart415/wiki/Press-Kit-1)
+### Developer blog-posts
+A _process journal_ relevant to the three projets is published online.
+* https://github.com/mlopezracine/cart415/blob/master/README.md 
+
+## FACTSHEET
+### Developer
+Mélina Lopez-Racine
+
+### Website
+* https://github.com/mlopezracine
+
+### Others
+* https://www.instagram.com/mlracine/
+* https://devmlopezracine.tumblr.com/
+* https://globalgamejam.org/users/captainoctopus
+
+### About Mélina Lopez-Racine
+Mélina holds a diploma of College Studies in 3D Animation, and is currently a full-time student in Computation Arts at Concordia University. She also participates in various game jams, and works on projects that may be called video games and/ or interactive experiences. 
+
+## CONTACT
+* email: mlopezracine@gmail.com
+
+
+
+
+
+
+
+
