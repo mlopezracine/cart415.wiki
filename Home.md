@@ -1,6 +1,6 @@
 ## PROJECTS
-* [Tanks vs Shadow Hands](https://github.com/mlopezracine/cart415/wiki/TANKSVSSHADOWHANDS)
-* [Screaming Tanks](https://github.com/mlopezracine/cart415/wiki/SCREAMINGTANKS)
+* [Tanks vs Shadow Hands](https://github.com/mlopezracine/cart415/wiki/TANKS-VS-SHADOW-HANDS)
+* [Screaming Tanks](https://github.com/mlopezracine/cart415/wiki/SCREAMING-TANKS)
 * [AfterTanks](https://github.com/mlopezracine/cart415/wiki/AFTERTANKS)
 
 ### Developer Process Journal
