@@ -10,7 +10,7 @@ A _process journal_ relevant to the three projets above is published online on t
 
 ### Video
 A video of all three projects is available online at this link. <br>
-[Collection](https://youtu.be/vT-GqrFNp1E)
+* https://youtu.be/vT-GqrFNp1E
 
 ## FACTSHEET
 ### Developer
