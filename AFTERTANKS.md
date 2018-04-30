@@ -34,7 +34,7 @@ Blue Tank has to try their best to destroy Red Tank. In case of failure, Blue Ta
 ![](https://i.imgur.com/HhnQhAe.jpg)
 
 ## VIDEO
-_
+![_After_Tanks!](https://www.youtube.com/watch?v=7AAr4rmO_AI&feature=youtu.be)
 
 ## ADDITIONAL LINKS
 [Process Journal](https://github.com/mlopezracine/cart415/blob/master/README.md#3d-objects-prototype) <br>
