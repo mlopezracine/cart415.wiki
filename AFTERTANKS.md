@@ -34,7 +34,8 @@ Blue Tank has to try their best to destroy Red Tank. In case of failure, Blue Ta
 ![](https://i.imgur.com/HhnQhAe.jpg)
 
 ## VIDEO
-![_After_Tanks!](https://youtu.be/7AAr4rmO_AI)
+Gameplay: [AfterTanks!](https://youtu.be/7AAr4rmO_AI) <br>
+Gameplay: [Collection](https://youtu.be/vT-GqrFNp1E)
 
 ## ADDITIONAL LINKS
 [Process Journal](https://github.com/mlopezracine/cart415/blob/master/README.md#3d-objects-prototype) <br>
