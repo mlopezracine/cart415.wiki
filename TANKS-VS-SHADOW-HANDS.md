@@ -34,7 +34,8 @@ Anyways, **Tanks vs Shadow Hands** was my first attempt to modify the tutorial T
 ![](https://i.imgur.com/jPY6C0Q.png)
 
 ## VIDEO
-![TANKS vs SHADOW HANDS](https://youtu.be/l7LGkpqjW3E)
+Gameplay: [TANKS vs SHADOW HANDS](https://youtu.be/l7LGkpqjW3E)
+Gameplay: [Collection](https://youtu.be/vT-GqrFNp1E)
 
 ## ADDITIONAL LINKS
 [Process Journal](https://github.com/mlopezracine/cart415/blob/master/README.md#light--camera-prototype) <br>
