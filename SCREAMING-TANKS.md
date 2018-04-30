@@ -34,7 +34,7 @@ It's free!
 ![](https://i.imgur.com/193iCK4.jpg)
 
 ## VIDEO
-_
+Gameplay: [Collection](https://youtu.be/vT-GqrFNp1E)
 
 ## ADDITIONAL LINKS
 [Process Journal](https://github.com/mlopezracine/cart415/blob/master/README.md#sound-prototype) <br>
