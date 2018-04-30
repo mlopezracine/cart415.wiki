@@ -34,6 +34,7 @@ It's free!
 ![](https://i.imgur.com/193iCK4.jpg)
 
 ## VIDEO
+Gameplay: [Screaming Tanks](https://youtu.be/AAvPGDCxuUQ)<br>
 Gameplay: [Collection](https://youtu.be/vT-GqrFNp1E)
 
 ## ADDITIONAL LINKS
